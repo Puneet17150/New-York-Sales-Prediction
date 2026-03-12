@@ -1,0 +1,15 @@
+# Data Manipulation and Analysis
+pandas
+numpy
+pyarrow  # Required for reading .parquet files
+
+# Machine Learning Models
+scikit-learn
+xgboost
+
+# Visualization
+matplotlib
+seaborn
+
+# Environment
+ipykernel

@@ -1,0 +1,27 @@
+# --- Large Data Files (Kaggle/Dataset) ---
+# Ignoring the heavy Parquet files (over 100MB)
+parkuet_file/
+*.parquet
+
+# Ignoring raw data CSVs
+test.csv
+sample_submission.csv
+data/
+
+# --- Keeping specific outputs ---
+# This allows your 'best_submissions' folder but ignores other random CSVs
+*.csv
+!best_submissions/*.csv
+
+# --- Python & Jupyter leftovers ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.anaconda/
+.vscode/
+
+# --- Model Exports ---
+# These are often too large for GitHub
+*.pkl
+*.joblib
+*.save
